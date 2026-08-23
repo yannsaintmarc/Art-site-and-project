@@ -1,0 +1,349 @@
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(17px, 1.1vw + 14px, 19px);
+  line-height: 1.7;
+  color: #111;
+  background: #fff;
+}
+
+p {
+  max-width: 65ch;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Images */
+.image-block {
+  margin: 6rem auto;
+  text-align: center;
+}
+
+.image-block img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* (Optionnel) si tu veux un overlay, il faut position: relative sur .image-block
+.image-block { position: relative; }
+.image-block::after { ... }
+*/
+
+/* deactivate right-click (attention: ça désactive aussi les clics sur images) */
+img {
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  padding: 1.25rem 1.5rem;
+
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #ddd;
+}
+
+.site-header nav a {
+  margin-right: 1.5rem;
+  text-decoration: none;
+  color: #111;
+}
+
+/* Footer */
+.site-footer {
+  padding: 2rem 1.5rem;
+  border-top: 1px solid #ddd;
+  font-size: 1rem; /* <-- pas "1 rem" */
+}
+
+figure {
+  margin: 3rem 0;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 1rem; /* <-- pas "1 rem" */
+  color: #555;
+}
+
+/* Angels */
+.angels-page {
+  margin-top: 4rem;
+}
+
+.opening-quote {
+  text-align: center;
+  font-style: italic;
+  margin: 4rem 0;
+  color: #333;
+}
+
+.angels-text {
+  margin-bottom: 4rem;
+}
+
+.image-sequence {
+  margin: 6rem 0;
+}
+
+.image-sequence figure {
+  margin: 6rem 0;
+}
+
+.angels-residence {
+  margin-top: 6rem;
+}
+
+.angels-residence h3 {
+  margin-bottom: 1rem;
+  font-weight: normal;
+}
+
+/* Orientation images */
+@media (min-width: 1024px) {
+  .image-block.landscape img {
+    max-width: 100%;
+  }
+
+  .image-block.portrait img {
+    max-width: 60%;
+  }
+}
+
+/* Tablet & below */
+@media (max-width: 1023px) {
+  /* On enlève le sticky (comme tu voulais) */
+  .site-header {
+    position: static;
+  }
+
+  .image-block.portrait img {
+    max-width: 75%;
+  }
+
+  /* Réduit le “scroll lourd” */
+  .image-block,
+  .image-sequence figure {
+    margin: 2.5rem 0;
+  }
+
+  .image-sequence {
+    margin: 2.5rem 0;
+  }
+
+  .angels-page {
+    margin-top: 2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .site-header {
+    padding: 0.75rem 1rem;
+  }
+
+  .site-header nav a {
+    margin-right: 1rem;
+  }
+}
+
+/* Bio */
+.bio-page section {
+  margin: 3rem 0;
+}
+
+.bio-page h3 {
+  font-weight: normal;
+  margin-bottom: 1rem;
+}
+
+.axes {
+  white-space: pre-line;
+}
+
+.positioning {
+  margin-top: 4rem;
+  font-style: italic;
+  color: #333;
+}
+
+/* Language selector */
+.lang-switch {
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+/* Works */
+.works-page section {
+  margin: 4rem 0;
+}
+
+.work-item {
+  margin-bottom: 2.5rem;
+}
+
+.work-item h4 {
+  font-weight: normal;
+  margin-bottom: 0.5rem;
+}
+
+.languages {
+  white-space: pre-line;
+}
+
+.works-page ul {
+  list-style: none;
+  padding: 0;
+}
+
+.works-page li::before {
+  content: "— ";
+}
+
+/* Landing Page */
+.landing {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.landing img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.landing-overlay {
+  position: absolute;
+  bottom: 10%;
+  left: 10%;
+  color: white;
+}
+
+.landing-overlay h1 {
+  font-weight: normal;
+  letter-spacing: 0.05em;
+}
+
+.landing-overlay a {
+  color: white;
+  text-decoration: none;
+  margin-right: 1.5rem;
+}
+/* Header layout */
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: normal;
+}
+
+/* Desktop nav */
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.site-nav a {
+  margin-right: 0; /* on passe en gap */
+}
+
+/* Burger button (hidden on desktop) */
+.burger {
+  display: none;
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0.45rem 0.6rem;
+  cursor: pointer;
+}
+
+.burger-lines {
+  display: inline-block;
+  width: 22px;
+  height: 2px;
+  background: #111;
+  position: relative;
+}
+
+.burger-lines::before,
+.burger-lines::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 22px;
+  height: 2px;
+  background: #111;
+}
+
+.burger-lines::before {
+  top: -7px;
+}
+
+.burger-lines::after {
+  top: 7px;
+}
+
+/* Mobile / tablet nav */
+@media (max-width: 900px) {
+  .burger {
+    display: inline-block;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #ddd;
+    padding: 1rem 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  /* Important: le header doit être "référence" pour le menu absolu */
+  .site-header {
+    position: sticky; /* ou static si tu préfères */
+  }
+
+  .header-inner {
+    position: relative;
+    padding: 0.75rem 1rem; /* cohérent avec ton réglage mobile */
+  }
+
+  .lang-switch {
+    margin-top: 0.5rem;
+  }
+}
