@@ -1,13 +1,37 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  font-family: Georgia, "Times New Roman", serif;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Avenir, "Avenir Next", "Helvetica Neue", Arial, sans-serif;
   font-size: clamp(17px, 1.1vw + 14px, 19px);
   line-height: 1.7;
   color: #111;
   background: #fff;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
 }
 
 p {
@@ -31,6 +55,20 @@ p {
   height: auto;
   display: block;
   margin: 0 auto;
+}
+
+.image-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.image-trigger:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 6px;
 }
 
 /* (Optionnel) si tu veux un overlay, il faut position: relative sur .image-block
@@ -100,6 +138,91 @@ figcaption {
   margin: 6rem 0;
 }
 
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.image-grid .image-block {
+  margin: 0;
+}
+
+.image-grid .image-trigger {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.image-grid .image-block img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.lightbox {
+  position: fixed;
+  z-index: 2000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  background: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out;
+}
+
+.lightbox-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1100px);
+  color: #fff;
+  text-align: center;
+}
+
+.lightbox-content img {
+  display: block;
+  max-width: 100%;
+  max-height: 75vh;
+  margin: 0 auto;
+}
+
+.lightbox-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.lightbox-controls button {
+  border: 1px solid currentColor;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.project-header {
+  margin: 4rem 0 2rem;
+}
+
+.project-kicker {
+  margin-bottom: 0.5rem;
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.text-block {
+  margin: 2rem 0;
+}
+
 .image-sequence figure {
   margin: 6rem 0;
 }
@@ -115,11 +238,11 @@ figcaption {
 
 /* Orientation images */
 @media (min-width: 1024px) {
-  .image-block.landscape img {
+  .image-sequence:not(.image-grid) .image-block.landscape img {
     max-width: 100%;
   }
 
-  .image-block.portrait img {
+  .image-sequence:not(.image-grid) .image-block.portrait img {
     max-width: 60%;
   }
 }
@@ -131,7 +254,7 @@ figcaption {
     position: static;
   }
 
-  .image-block.portrait img {
+  .image-sequence:not(.image-grid) .image-block.portrait img {
     max-width: 75%;
   }
 
@@ -148,6 +271,14 @@ figcaption {
   .angels-page {
     margin-top: 2rem;
   }
+}
+
+@media (max-width: 700px) {
+  .image-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
 }
 
 /* Mobile */

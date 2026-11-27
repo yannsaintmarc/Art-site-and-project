@@ -1,3 +1,4 @@
+import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
 import { worksFR } from "../data/works.fr";
 import { worksEN } from "../data/works.en";

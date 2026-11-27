@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import useLang from "../hooks/useLang";
 
 export default function Header() {
@@ -14,9 +14,6 @@ export default function Header() {
 
     return `${nextPath}${search}${hash}`;
   };
-
-  // ferme le menu quand on change de page
-  useEffect(() => setOpen(false), [pathname]);
 
   return (
     <header className="site-header">
@@ -33,9 +30,10 @@ export default function Header() {
           <span className="burger-lines" aria-hidden="true" />
         </button>
 
-        <nav className={`site-nav ${open ? "is-open" : ""}`}>
+        <nav className={`site-nav ${open ? "is-open" : ""}`} onClick={() => setOpen(false)}>
           <Link to={`/${lang}/Bio`}>Bio</Link>
           <Link to={`/${lang}/Angels`}>Angels</Link>
+          <Link to={`/${lang}/Pythie`}>Pythie</Link>
           <Link to={`/${lang}/Works`}>Travaux &amp; CV</Link>
           <Link to={`/${lang}/Legal`}>{lang === "en" ? "Legal" : "Mentions"}</Link>
 

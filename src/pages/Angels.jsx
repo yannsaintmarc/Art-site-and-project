@@ -35,7 +35,7 @@ export default function Angels() {
         <p>{introText}</p>
       </section>
 
-      <ImageSequence sequence={angelsSequence} />
+      <ImageSequence sequence={angelsSequence} lang={lang} />
 
       <section className="angels-residence">
         <p>{residenceText}</p>
