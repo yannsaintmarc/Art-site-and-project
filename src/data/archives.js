@@ -1,13 +1,8 @@
-export const worksContent = {
+export const archivesContent = {
   fr: {
-    title: "Travaux & CV",
+    title: "Archives",
     labels: {
       works: "Travaux antérieurs",
-      cv: "Curriculum Vitae",
-      formation: "Formation",
-      projects: "Projets",
-      residences: "Résidences & recherches",
-      languages: "Langues",
       resources: "Ressources",
     },
     works: [
@@ -24,26 +19,15 @@ Navires interroge la relation entre l’humain, le paysage et les trajectoires i
 Totems s’inscrit dans une réflexion sur les vestiges, les signes et la persistance des formes.`,
       },
     ],
-    cv: {
-      formation: "Études supérieures en arts plastiques et photographie.",
-      projects: "ANGELS — projet de recherche artistique au long cours.",
-      residences: "Recherches artistiques indépendantes en France.",
-      languages: "Français : langue maternelle\nAnglais : niveau professionnel",
-    },
-    resources: {
-      pdf: "Télécharger le dossier artistique (PDF)",
-      wordpress: "Site WordPress",
-    },
+    resources: [
+      "Télécharger le dossier artistique (PDF)",
+      "Site WordPress",
+    ],
   },
   en: {
-    title: "Works & CV",
+    title: "Archives",
     labels: {
       works: "Previous works",
-      cv: "Curriculum Vitae",
-      formation: "Education",
-      projects: "Projects",
-      residences: "Residencies & research",
-      languages: "Languages",
       resources: "Resources",
     },
     works: [
@@ -60,15 +44,9 @@ Navires questions the relationship between humans, landscape, and the invisible 
 Totems reflects on vestiges, signs, and the persistence of forms.`,
       },
     ],
-    cv: {
-      formation: "Higher education in visual arts and photography.",
-      projects: "ANGELS — long-term artistic research project.",
-      residences: "Independent artistic research projects in France.",
-      languages: "French: native\nEnglish: professional proficiency",
-    },
-    resources: {
-      pdf: "Download the artistic dossier (PDF)",
-      wordpress: "WordPress website",
-    },
+    resources: [
+      "Download the artistic dossier (PDF)",
+      "WordPress website",
+    ],
   },
 };

@@ -82,216 +82,201 @@ img {
   pointer-events: none;
 }
 
-/* Header */
+/* Header et navigation */
+
 .site-header {
   position: sticky;
   top: 0;
   z-index: 1000;
-
-  padding: 1.25rem 1.5rem;
-
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid #ddd;
 }
 
-.site-header nav a {
-  margin-right: 1.5rem;
-  text-decoration: none;
-  color: #111;
-}
-
-/* Footer */
-.site-footer {
-  padding: 2rem 1.5rem;
-  border-top: 1px solid #ddd;
-  font-size: 1rem; /* <-- pas "1 rem" */
-}
-
-figure {
-  margin: 3rem 0;
-  text-align: center;
-}
-
-figcaption {
-  font-size: 1rem; /* <-- pas "1 rem" */
-  color: #555;
-}
-
-/* Angels */
-.angels-page {
-  margin-top: 4rem;
-}
-
-.opening-quote {
-  text-align: center;
-  font-style: italic;
-  margin: 4rem 0;
-  color: #333;
-}
-
-.angels-text {
-  margin-bottom: 4rem;
-}
-
-.image-sequence {
-  margin: 6rem 0;
-}
-
-.image-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+.header-inner {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 1.5rem;
 }
 
-.image-grid .image-block {
+.site-title {
   margin: 0;
+  font-size: 1.2rem;
+  font-weight: normal;
+  white-space: nowrap;
+}
+.site-title a {
+  color: inherit;
+  text-decoration: none;
 }
 
-.image-grid .image-trigger {
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
+.site-title a:hover {
+  text-decoration: underline;
 }
 
-.image-grid .image-block img {
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-}
-
-.lightbox {
-  position: fixed;
-  z-index: 2000;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 1.5rem;
-}
-
-.lightbox-backdrop {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  border: 0;
-  background: rgba(0, 0, 0, 0.9);
-  cursor: zoom-out;
-}
-
-.lightbox-content {
-  position: relative;
-  z-index: 1;
-  width: min(100%, 1100px);
-  color: #fff;
-  text-align: center;
-}
-
-.lightbox-content img {
-  display: block;
-  max-width: 100%;
-  max-height: 75vh;
-  margin: 0 auto;
-}
-
-.lightbox-controls {
+.site-nav {
   display: flex;
-  justify-content: center;
-  gap: 0.75rem;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.9rem;
 }
 
-.lightbox-controls button {
-  border: 1px solid currentColor;
-  padding: 0.5rem 0.75rem;
+.site-nav > a,
+.nav-dropdown-toggle,
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: normal;
+  line-height: 1.4;
+}
+
+.site-nav > a,
+.lang-switch a,
+.nav-dropdown-menu a {
+  color: #111;
+  text-decoration: none;
+}
+
+.site-nav > a:visited,
+.lang-switch a:visited,
+.nav-dropdown-menu a:visited {
+  color: #111;
+}
+
+.site-nav > a:hover,
+.lang-switch a:hover,
+.nav-dropdown-menu a:hover {
+  text-decoration: underline;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  border: none;
   background: transparent;
-  color: #fff;
-  font: inherit;
+  color: #111;
   cursor: pointer;
 }
 
-.project-header {
-  margin: 4rem 0 2rem;
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -1rem;
+  min-width: 160px;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
-.project-kicker {
-  margin-bottom: 0.5rem;
-  font-size: 0.8em;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+.nav-dropdown-menu.is-open {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
 }
 
-.text-block {
-  margin: 2rem 0;
+.nav-dropdown-menu a {
+  white-space: nowrap;
+  font-size: 0.9rem;
 }
 
-.image-sequence figure {
-  margin: 6rem 0;
+.lang-switch {
+  white-space: nowrap;
 }
 
-.angels-residence {
-  margin-top: 6rem;
+.burger {
+  display: none;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
 }
 
-.angels-residence h3 {
-  margin-bottom: 1rem;
-  font-weight: normal;
+.burger-lines {
+  display: inline-block;
+  position: relative;
+  width: 22px;
+  height: 2px;
+  background: #111;
 }
 
-/* Orientation images */
-@media (min-width: 1024px) {
-  .image-sequence:not(.image-grid) .image-block.landscape img {
-    max-width: 100%;
-  }
-
-  .image-sequence:not(.image-grid) .image-block.portrait img {
-    max-width: 60%;
-  }
+.burger-lines::before,
+.burger-lines::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 22px;
+  height: 2px;
+  background: #111;
 }
 
-/* Tablet & below */
-@media (max-width: 1023px) {
-  /* On enlève le sticky (comme tu voulais) */
-  .site-header {
-    position: static;
-  }
-
-  .image-sequence:not(.image-grid) .image-block.portrait img {
-    max-width: 75%;
-  }
-
-  /* Réduit le “scroll lourd” */
-  .image-block,
-  .image-sequence figure {
-    margin: 2.5rem 0;
-  }
-
-  .image-sequence {
-    margin: 2.5rem 0;
-  }
-
-  .angels-page {
-    margin-top: 2rem;
-  }
+.burger-lines::before {
+  top: -7px;
 }
 
-@media (max-width: 700px) {
-  .image-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
+.burger-lines::after {
+  top: 7px;
 }
 
-/* Mobile */
+/* Navigation mobile et tablette */
+
 @media (max-width: 900px) {
-  .site-header {
+  .header-inner {
     padding: 0.75rem 1rem;
   }
 
-  .site-header nav a {
-    margin-right: 1rem;
+  .burger {
+    display: inline-block;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.98);
+    border-bottom: 1px solid #ddd;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .nav-dropdown-menu {
+    position: static;
+    min-width: 0;
+    margin-top: 0.75rem;
+    padding: 0 0 0 1rem;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .lang-switch {
+    margin-top: 0.25rem;
   }
 }
-
 /* Bio */
 .bio-page section {
   margin: 3rem 0;
@@ -310,12 +295,6 @@ figcaption {
   margin-top: 4rem;
   font-style: italic;
   color: #333;
-}
-
-/* Language selector */
-.lang-switch {
-  margin-top: 1rem;
-  font-size: 1rem;
 }
 
 /* Works */
@@ -375,16 +354,6 @@ figcaption {
   text-decoration: none;
   margin-right: 1.5rem;
 }
-/* Header layout */
-.header-inner {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 1.25rem 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
 
 .site-title {
   margin: 0;
@@ -392,25 +361,8 @@ figcaption {
   font-weight: normal;
 }
 
-/* Desktop nav */
-.site-nav {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-}
-
 .site-nav a {
   margin-right: 0; /* on passe en gap */
-}
-
-/* Burger button (hidden on desktop) */
-.burger {
-  display: none;
-  background: none;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  padding: 0.45rem 0.6rem;
-  cursor: pointer;
 }
 
 .burger-lines {
@@ -437,44 +389,4 @@ figcaption {
 
 .burger-lines::after {
   top: 7px;
-}
-
-/* Mobile / tablet nav */
-@media (max-width: 900px) {
-  .burger {
-    display: inline-block;
-  }
-
-  .site-nav {
-    display: none;
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 100%;
-    background: rgba(255, 255, 255, 0.98);
-    backdrop-filter: blur(6px);
-    border-bottom: 1px solid #ddd;
-    padding: 1rem 1.5rem;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
-  }
-
-  .site-nav.is-open {
-    display: flex;
-  }
-
-  /* Important: le header doit être "référence" pour le menu absolu */
-  .site-header {
-    position: sticky; /* ou static si tu préfères */
-  }
-
-  .header-inner {
-    position: relative;
-    padding: 0.75rem 1rem; /* cohérent avec ton réglage mobile */
-  }
-
-  .lang-switch {
-    margin-top: 0.5rem;
-  }
 }

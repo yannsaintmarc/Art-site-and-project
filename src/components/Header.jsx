@@ -1,3 +1,4 @@
+
 import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
 import useLang from "../hooks/useLang";
@@ -6,6 +7,7 @@ export default function Header() {
   const lang = useLang("fr");
   const { pathname, search, hash } = useLocation();
   const [open, setOpen] = useState(false);
+  const [worksOpen, setWorksOpen] = useState(false);
 
   const switchTo = (targetLang) => {
     const nextPath = pathname.match(/^\/(fr|en)(?=\/|$)/)
@@ -15,10 +17,15 @@ export default function Header() {
     return `${nextPath}${search}${hash}`;
   };
 
+  const closeMenu = () => {
+    setOpen(false);
+    setWorksOpen(false);
+  };
+
   return (
     <header className="site-header">
       <div className="header-inner">
-        <h1 className="site-title">Yann Saint-Marc</h1>
+        <h1 className="site-title"><Link to={`/Home`}>Yann Saint-Marc</Link></h1>
 
         <button
           className="burger"
@@ -30,12 +37,44 @@ export default function Header() {
           <span className="burger-lines" aria-hidden="true" />
         </button>
 
-        <nav className={`site-nav ${open ? "is-open" : ""}`} onClick={() => setOpen(false)}>
-          <Link to={`/${lang}/Bio`}>Bio</Link>
-          <Link to={`/${lang}/Angels`}>Angels</Link>
-          <Link to={`/${lang}/Pythie`}>Pythie</Link>
-          <Link to={`/${lang}/Works`}>Travaux &amp; CV</Link>
-          <Link to={`/${lang}/Legal`}>{lang === "en" ? "Legal" : "Mentions"}</Link>
+        <nav className={`site-nav ${open ? "is-open" : ""}`}>
+          <Link to={`/${lang}/Bio`} onClick={closeMenu}>
+            BIO
+          </Link>
+
+          <div className="nav-dropdown">
+            <button
+              type="button"
+              className="nav-dropdown-toggle"
+              aria-expanded={worksOpen}
+              onClick={() => setWorksOpen((v) => !v)}
+            >
+              TRAVAUX
+            </button>
+
+            <div className={`nav-dropdown-menu ${worksOpen ? "is-open" : ""}`}>
+              <Link to={`/${lang}/Angels`} onClick={closeMenu}>
+                Angels
+              </Link>
+              <Link to={`/${lang}/Pythie`} onClick={closeMenu}>
+                Pythie
+              </Link>
+              <Link to={`/${lang}/Item1`} onClick={closeMenu}>
+                Item 1
+              </Link>
+              <Link to={`/${lang}/Item2`} onClick={closeMenu}>
+                Item 2
+              </Link>
+            </div>
+          </div>
+
+          <Link to={`/${lang}/Archives`} onClick={closeMenu}>
+            ARCHIVES
+          </Link>
+
+          <Link to={`/${lang}/CV`} onClick={closeMenu}>
+            CV
+          </Link>
 
           <span className="lang-switch">
             <Link to={switchTo("fr")} aria-current={lang === "fr" ? "page" : undefined}>
