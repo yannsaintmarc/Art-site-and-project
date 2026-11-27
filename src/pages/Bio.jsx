@@ -1,7 +1,6 @@
 import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
-import { bioFR } from "../data/bio.fr";
-import { bioEN } from "../data/bio.en";
+import { bioContent } from "../data/bio";
 
 export default function Bio() {
   const lang = useLang();
@@ -11,24 +10,24 @@ export default function Bio() {
     return <Navigate to="/fr/Bio" replace />;
   }
 
-  const data = lang === "en" ? bioEN : bioFR;
+  const data = bioContent[lang] ?? bioContent.fr;
 
   return (
     <article className="bio-page">
       <h2>{data.title}</h2>
 
       <section>
-        <h3>{lang === "en" ? "Biography" : "Biographie"}</h3>
+        <h3>{data.labels.biography}</h3>
         <p>{data.biography}</p>
       </section>
 
       <section>
-        <h3>{lang === "en" ? "Artistic approach" : "Démarche artistique"}</h3>
+        <h3>{data.labels.approach}</h3>
         <p>{data.approach}</p>
       </section>
 
       <section>
-        <h3>{lang === "en" ? "Research axes" : "Axes de recherche"}</h3>
+        <h3>{data.labels.axes}</h3>
         <p className="axes">{data.axes}</p>
       </section>
 

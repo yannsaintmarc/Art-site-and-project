@@ -8,90 +8,120 @@ import seuil from "../assets/images/angels/seuil.jpg";
 import veille from "../assets/images/angels/veille.jpg";
 import vestige from "../assets/images/angels/vestige.jpg";
 
-export const angelsIntro = `
-ANGELS est un projet de recherche artistique développé sur une
-dizaine d’années. Il explore la persistance de figures mythologiques
-dans des paysages contemporains marqués par la transformation,
-l’effacement et la mémoire.
-
-Les figures qui apparaissent ne relèvent ni de la narration ni de
-l’illustration. Elles agissent comme des seuils, des vestiges ou des
-apparitions, inscrites dans une temporalité longue.
-`;
-
-
-export const angelsSequence = [
+const sequence = [
   {
     id: 1,
     src: englouti,
     legend: null,
     orientation: "portrait",
-    alt: "Figure angélique partiellement immergée dans l’eau, paysage sombre et silencieux."
+    alt: {
+      fr: "Figure angélique partiellement immergée dans l’eau, paysage sombre et silencieux.",
+      en: "Angel-like figure partially submerged in water, in a dark and silent landscape.",
+    },
   },
   {
     id: 2,
     src: assemblee,
-    legend: "Assemblée",
+    legend: { fr: "Assemblée", en: "Assembly" },
     orientation: "portrait",
-    alt: "Trois figures alignées dans le creux d’un tronc d’arbre, surgissant comme une apparition."
+    alt: {
+      fr: "Trois figures alignées dans le creux d’un tronc d’arbre, surgissant comme une apparition.",
+      en: "Three figures aligned in the hollow of a tree trunk, emerging like an apparition.",
+    },
   },
   {
     id: 3,
     src: abri,
-    legend: "Abri",
+    legend: { fr: "Abri", en: "Shelter" },
     orientation: "landscape",
-    alt: "Fragment végétal protecteur évoquant un abri naturel dans le paysage."
+    alt: {
+      fr: "Fragment végétal protecteur évoquant un abri naturel dans le paysage.",
+      en: "A protective vegetal fragment evoking a natural shelter in the landscape.",
+    },
   },
   {
     id: 4,
     src: enfouissement,
-    legend: "Enfouissement",
+    legend: { fr: "Enfouissement", en: "Burial" },
     orientation: "landscape",
-    alt: "Figure partiellement ensevelie sous des algues sur le rivage."
+    alt: {
+      fr: "Figure partiellement ensevelie sous des algues sur le rivage.",
+      en: "Figure partially buried beneath seaweed on the shore.",
+    },
   },
   {
     id: 5,
     src: seuil,
-    legend: "Seuil",
+    legend: { fr: "Seuil", en: "Threshold" },
     orientation: "portrait",
-    alt: "Trois figures sur un sol cimenté, dont la texture forme une abstraction."
+    alt: {
+      fr: "Trois figures sur un sol cimenté, dont la texture forme une abstraction.",
+      en: "Three figures on a concrete ground whose texture forms an abstraction.",
+    },
   },
   {
     id: 6,
     src:  apparition,
-    legend: "Apparition",
+    legend: { fr: "Apparition", en: "Apparition" },
     orientation: "portrait",
-    alt: "Figure dressée dans le paysage, semblant veiller silencieusement."
+    alt: {
+      fr: "Figure dressée dans le paysage, semblant veiller silencieusement.",
+      en: "A standing figure in the landscape, seemingly keeping silent watch.",
+    },
   },
   {
     id: 7,
     src: vestige,
-    legend: "Vestige",
+    legend: { fr: "Vestige", en: "Vestige" },
     orientation: "portrait",
-    alt: "Trois figures disposées sur une grille de métal rouillé."
+    alt: {
+      fr: "Trois figures disposées sur une grille de métal rouillé.",
+      en: "Three figures arranged on a rusted metal grid.",
+    },
   },
   {
     id: 8,
     src: veille,
-    legend: "Veille",
+    legend: { fr: "Veille", en: "Watch" },
     orientation: "portrait",
-    alt: "Figure dressée dans le paysage, semblant veiller silencieusement."
+    alt: {
+      fr: "Figure dressée dans le paysage, semblant veiller silencieusement.",
+      en: "A standing figure in the landscape, seemingly keeping silent watch.",
+    },
   },
   {
     id: 9,
     src: persistance,
-    legend: "Persistance",
+    legend: { fr: "Persistance", en: "Persistence" },
     orientation: "landscape",
-    alt: "Figure angélique posée sur une branche, vestige d’une présence ancienne."
+    alt: {
+      fr: "Figure angélique posée sur une branche, vestige d’une présence ancienne.",
+      en: "Angel-like figure resting on a branch, a vestige of an ancient presence.",
+    },
   }
 ];
 
-export const angelsResidence = `
-Le projet ANGELS se déploie particulièrement dans le cadre de
-résidences artistiques, envisagées comme des temps de recherche,
-d’immersion et de production légère.
+export const angelsContent = {
+  fr: {
+    quote: "Le monde est un texte en devenir.",
+    quoteAuthor: "Kenneth White",
+    intro: `ANGELS est un projet de recherche artistique développé sur une dizaine d’années. Il explore la persistance de figures mythologiques dans des paysages contemporains marqués par la transformation, l’effacement et la mémoire.
 
-La résidence est pensée comme un espace d’attention, permettant
-une exploration sensible du territoire, sans attente de production
-spectaculaire. Les formes de restitution restent sobres et ouvertes.
-`;
+Les figures qui apparaissent ne relèvent ni de la narration ni de l’illustration. Elles agissent comme des seuils, des vestiges ou des apparitions, inscrites dans une temporalité longue.`,
+    residence: `Le projet ANGELS se déploie particulièrement dans le cadre de résidences artistiques, envisagées comme des temps de recherche, d’immersion et de production légère.
+
+La résidence est pensée comme un espace d’attention, permettant une exploration sensible du territoire, sans attente de production spectaculaire. Les formes de restitution restent sobres et ouvertes.`,
+    sequence,
+  },
+  en: {
+    quote: "The world is a text in the making.",
+    quoteAuthor: "Kenneth White",
+    intro: `ANGELS is a long-term artistic research project developed over more than a decade. It explores the persistence of mythological figures within contemporary landscapes shaped by transformation, erasure, and memory.
+
+The figures that appear do not belong to narration or illustration. They act as thresholds, vestiges, or apparitions, embedded in extended temporalities.`,
+    residence: `ANGELS unfolds particularly within the context of artistic residencies, conceived as moments of research, immersion, and light production.
+
+The residency is understood as a space of attention, allowing a sensitive exploration of a territory, without expectations of spectacular outcomes. Forms of presentation remain sober and open.`,
+    sequence,
+  },
+};

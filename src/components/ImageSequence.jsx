@@ -22,25 +22,32 @@ export default function ImageSequence({ sequence, lang = "fr" }) {
     typeof activeItem?.legend === "string"
       ? activeItem.legend
       : activeItem?.legend?.[lang] ?? activeItem?.legend?.fr;
+  const activeAlt =
+    typeof activeItem?.alt === "string"
+      ? activeItem.alt
+      : activeItem?.alt?.[lang] ?? activeItem?.alt?.fr ?? "";
+  const labels = lang === "en"
+    ? { gallery: "Image gallery", dialog: "Enlarged image", close: "Close", previous: "Previous", next: "Next" }
+    : { gallery: "Galerie d’images", dialog: "Image agrandie", close: "Fermer", previous: "Précédente", next: "Suivante" };
 
   return (
     <>
-      <section className="image-sequence image-grid" aria-label="Galerie d’images">
+      <section className="image-sequence image-grid" aria-label={labels.gallery}>
         {sequence.map((item, index) => (
           <ImageBlock key={item.id} src={item.src} legend={item.legend} alt={item.alt} orientation={item.orientation} lang={lang} onOpen={() => setActiveIndex(index)} />
         ))}
       </section>
 
       {activeItem && (
-        <div className="lightbox" role="dialog" aria-modal="true" aria-label="Image agrandie">
-          <button className="lightbox-backdrop" type="button" onClick={() => setActiveIndex(null)} aria-label="Fermer la galerie" />
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label={labels.dialog}>
+          <button className="lightbox-backdrop" type="button" onClick={() => setActiveIndex(null)} aria-label={labels.close} />
           <div className="lightbox-content">
-            <img src={activeItem.src} alt={activeItem.alt} draggable="false" />
+            <img src={activeItem.src} alt={activeAlt} draggable="false" />
             {activeLegend && <p>{activeLegend}</p>}
             <div className="lightbox-controls">
-              <button type="button" onClick={() => setActiveIndex((activeIndex - 1 + sequence.length) % sequence.length)}>Précédente</button>
-              <button type="button" onClick={() => setActiveIndex(null)}>Fermer</button>
-              <button type="button" onClick={() => setActiveIndex((activeIndex + 1) % sequence.length)}>Suivante</button>
+              <button type="button" onClick={() => setActiveIndex((activeIndex - 1 + sequence.length) % sequence.length)}>{labels.previous}</button>
+              <button type="button" onClick={() => setActiveIndex(null)}>{labels.close}</button>
+              <button type="button" onClick={() => setActiveIndex((activeIndex + 1) % sequence.length)}>{labels.next}</button>
             </div>
           </div>
         </div>

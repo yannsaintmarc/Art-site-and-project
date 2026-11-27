@@ -1,14 +1,9 @@
 import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
-import {
-  angelsIntro,
-  angelsSequence,
-  angelsResidence,
-} from "../data/angels";
-
-import { angelsIntroEN, angelsResidenceEN } from "../data/angels.en";
+import { angelsContent } from "../data/angels";
 
 import ImageSequence from "../components/ImageSequence";
+import TextBlock from "../components/TextBlock";
 
 export default function Angels() {
   const lang = useLang();
@@ -19,27 +14,21 @@ export default function Angels() {
     return <Navigate to="/fr/Angels" replace />;
   }
 
-  const introText = lang === "en" ? (angelsIntroEN ?? "") : (angelsIntro ?? "");
-  const residenceText =
-    lang === "en" ? (angelsResidenceEN ?? "") : (angelsResidence ?? "");
+  const content = angelsContent[lang] ?? angelsContent.fr;
 
   return (
     <article className="angels-page">
       <blockquote className="opening-quote">
-        Le monde est un texte en devenir.
+        {content.quote}
         <br />
-        <small>Kenneth White</small>
+        <small>{content.quoteAuthor}</small>
       </blockquote>
 
-      <section className="angels-text">
-        <p>{introText}</p>
-      </section>
+      <TextBlock text={content.intro} className="angels-text" />
 
-      <ImageSequence sequence={angelsSequence} lang={lang} />
+      <ImageSequence sequence={content.sequence} lang={lang} />
 
-      <section className="angels-residence">
-        <p>{residenceText}</p>
-      </section>
+      <TextBlock text={content.residence} className="angels-residence" />
     </article>
   );
 }

@@ -10,7 +10,7 @@ export default function Pythie() {
   return (
     <article className="project-page pythie-page">
       <header className="project-header">
-        <p className="project-kicker">{lang === "en" ? "Work in progress" : "Projet en cours"}</p>
+        <p className="project-kicker">{content.kicker}</p>
         <h2>{content.title}</h2>
       </header>
       <TextBlock text={content.intro} className="project-intro" />

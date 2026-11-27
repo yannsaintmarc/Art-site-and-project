@@ -1,7 +1,6 @@
 import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
-import { worksFR } from "../data/works.fr";
-import { worksEN } from "../data/works.en";
+import { worksContent } from "../data/works";
 
 export default function Works() {
   const lang = useLang();
@@ -11,7 +10,7 @@ export default function Works() {
     return <Navigate to="/fr/Works" replace />;
   }
 
-  const data = lang === "en" ? worksEN : worksFR;
+  const data = worksContent[lang] ?? worksContent.fr;
 
   return (
     <article className="works-page">
@@ -19,7 +18,7 @@ export default function Works() {
 
       {/* Travaux antérieurs */}
       <section>
-        <h3>{lang === "en" ? "Previous works" : "Travaux antérieurs"}</h3>
+        <h3>{data.labels.works}</h3>
 
         {data.works.map((work, index) => (
           <div key={index} className="work-item">
@@ -31,24 +30,24 @@ export default function Works() {
 
       {/* CV */}
       <section>
-        <h3>Curriculum Vitae</h3>
+        <h3>{data.labels.cv}</h3>
 
-        <h4>{lang === "en" ? "Education" : "Formation"}</h4>
+        <h4>{data.labels.formation}</h4>
         <p>{data.cv.formation}</p>
 
-        <h4>{lang === "en" ? "Projects" : "Projets"}</h4>
+        <h4>{data.labels.projects}</h4>
         <p>{data.cv.projects}</p>
 
-        <h4>{lang === "en" ? "Residencies & research" : "Résidences & recherches"}</h4>
+        <h4>{data.labels.residences}</h4>
         <p>{data.cv.residences}</p>
 
-        <h4>{lang === "en" ? "Languages" : "Langues"}</h4>
+        <h4>{data.labels.languages}</h4>
         <p className="languages">{data.cv.languages}</p>
       </section>
 
       {/* Ressources */}
       <section>
-        <h3>{lang === "en" ? "Resources" : "Ressources"}</h3>
+        <h3>{data.labels.resources}</h3>
         <ul>
           <li>{data.resources.pdf}</li>
           <li>{data.resources.wordpress}</li>
