@@ -5,10 +5,9 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Bio from "./pages/Bio";
 import Angels from "./pages/Angels";
-import Pythie from "./pages/pyhie";
+import Pythie from "./pages/Pyhie";
 import Works from "./pages/Works";
 import Legal from "./pages/Legal";
-
 import LangLayout from "./layouts/LangLayout";
 
 export default function App() {
