@@ -1,22 +1,18 @@
-import { Link } from "react-router-dom";
-import englouti from "../assets/images/angels/englouti.jpg";
+
+import ImageSequence from "../components/ImageSequence";
+import { homeImages } from "../data/dataImages";
+import useLang from "../hooks/useLang";
 
 export default function Home() {
-    return (
-      <div className="landing">
-        <img
-          src={englouti}
-          alt="Figure emerging from water, ANGELS project"
-        />
+  const lang = useLang("fr");
 
-        <div className="landing-overlay">
-          <h1>ANGELS / ENGELS / ANGES</h1>
-  
-          <nav>
-            <Link to="/fr/Angels">Projet</Link>
-            <Link to="/fr/Bio">Biographie</Link>
-          </nav>
-        </div>
-      </div>
-    );
-  }
+  return (
+    <div className="landing">
+      <ImageSequence
+        sequence={homeImages}
+        mode="random"
+        lang={lang}
+      />
+    </div>
+  );
+}

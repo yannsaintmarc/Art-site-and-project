@@ -23,7 +23,9 @@ export default function Angels() {
         <br />
         <small>{content.quoteAuthor}</small>
       </blockquote>
-
+      <header className="project-header">
+        <h2>{content.title}</h2>
+      </header>
       <TextBlock text={content.intro} className="angels-text" />
 
       <ImageSequence sequence={content.sequence} lang={lang} />

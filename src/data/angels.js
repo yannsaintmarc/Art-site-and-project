@@ -105,6 +105,7 @@ export const angelsContent = {
   fr: {
     quote: "Le monde est un texte en devenir.",
     quoteAuthor: "Kenneth White",
+    title: "ANGELS",
     intro: `ANGELS est un projet de recherche artistique développé sur une dizaine d’années. Il explore la persistance de figures mythologiques dans des paysages contemporains marqués par la transformation, l’effacement et la mémoire.
 
 Les figures qui apparaissent ne relèvent ni de la narration ni de l’illustration. Elles agissent comme des seuils, des vestiges ou des apparitions, inscrites dans une temporalité longue.`,
@@ -116,6 +117,7 @@ La résidence est pensée comme un espace d’attention, permettant une explorat
   en: {
     quote: "The world is a text in the making.",
     quoteAuthor: "Kenneth White",
+    title: "ANGELS",
     intro: `ANGELS is a long-term artistic research project developed over more than a decade. It explores the persistence of mythological figures within contemporary landscapes shaped by transformation, erasure, and memory.
 
 The figures that appear do not belong to narration or illustration. They act as thresholds, vestiges, or apparitions, embedded in extended temporalities.`,
