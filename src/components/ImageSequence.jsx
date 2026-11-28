@@ -1,34 +1,77 @@
 
 import ImageBlock from "./ImageBlock";
 import useRandomImage from "../hooks/useRandomImage";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 
 export default function ImageSequence({
   sequence = [],
   lang = "fr",
   mode = "gallery",
 }) {
-  const [activeIndex, setActiveIndex] = useState(null);
+  const [activeItemId, setActiveItemId] = useState(null);
   const randomImage = useRandomImage(sequence);
 
-  const activeItem = activeIndex === null ? null : sequence[activeIndex];
+  const activeItem =
+    activeItemId === null
+      ? null
+      : sequence.find((item) => item.id === activeItemId) ?? null;
+
+  const galleryItems = sequence.filter((item) => item.isCover !== false);
+
+  const activeSequence = useMemo(() => {
+    if (!activeItem) return [];
+
+    if (activeItem.series === null) {
+      return [activeItem];
+    }
+
+    if (activeItem.series === undefined) {
+      return sequence;
+    }
+
+    return sequence.filter(
+      (item) => item.series === activeItem.series
+    );
+  }, [activeItem, sequence]);
+
+  const activeIndex = activeSequence.findIndex(
+    (item) => item.id === activeItemId
+  );
+
+  const navigate = useCallback(
+  (direction) => {
+    if (activeSequence.length < 2 || activeIndex < 0) return;
+
+    const nextIndex =
+      (activeIndex + direction + activeSequence.length) %
+      activeSequence.length;
+
+    setActiveItemId(activeSequence[nextIndex].id);
+  },
+  [activeSequence, activeIndex]
+);
 
   useEffect(() => {
-    if (activeIndex === null || mode !== "gallery") return undefined;
+    if (activeItemId === null || mode !== "gallery") return undefined;
 
     const onKeyDown = (event) => {
-      if (event.key === "Escape") setActiveIndex(null);
-      if (event.key === "ArrowLeft") {
-        setActiveIndex((index) => (index - 1 + sequence.length) % sequence.length);
+      if (event.key === "Escape") {
+        setActiveItemId(null);
       }
+
+      if (event.key === "ArrowLeft") {
+        navigate(-1);
+      }
+
       if (event.key === "ArrowRight") {
-        setActiveIndex((index) => (index + 1) % sequence.length);
+        navigate(1);
       }
     };
 
     window.addEventListener("keydown", onKeyDown);
+
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [activeIndex, sequence.length, mode]);
+  }, [activeItemId, activeIndex, activeSequence, mode, navigate]);
 
   if (mode === "random") {
     if (!randomImage) return null;
@@ -78,7 +121,7 @@ export default function ImageSequence({
         className="image-sequence image-grid"
         aria-label={labels.gallery}
       >
-        {sequence.map((item, index) => (
+        {galleryItems.map((item) => (
           <ImageBlock
             key={item.id}
             src={item.src}
@@ -86,7 +129,7 @@ export default function ImageSequence({
             alt={item.alt}
             orientation={item.orientation}
             lang={lang}
-            onOpen={() => setActiveIndex(index)}
+            onOpen={() => setActiveItemId(item.id)}
           />
         ))}
       </section>
@@ -101,34 +144,34 @@ export default function ImageSequence({
           <button
             className="lightbox-backdrop"
             type="button"
-            onClick={() => setActiveIndex(null)}
+            onClick={() => setActiveItemId(null)}
             aria-label={labels.close}
           />
+
           <div className="lightbox-content">
             <img src={activeItem.src} alt={activeAlt} draggable="false" />
+
             {activeLegend && <p>{activeLegend}</p>}
+
             <div className="lightbox-controls">
+              {activeSequence.length > 1 && (
+                <button type="button" onClick={() => navigate(-1)}>
+                  {labels.previous}
+                </button>
+              )}
+
               <button
                 type="button"
-                onClick={() =>
-                  setActiveIndex(
-                    (activeIndex - 1 + sequence.length) % sequence.length
-                  )
-                }
+                onClick={() => setActiveItemId(null)}
               >
-                {labels.previous}
-              </button>
-              <button type="button" onClick={() => setActiveIndex(null)}>
                 {labels.close}
               </button>
-              <button
-                type="button"
-                onClick={() =>
-                  setActiveIndex((activeIndex + 1) % sequence.length)
-                }
-              >
-                {labels.next}
-              </button>
+
+              {activeSequence.length > 1 && (
+                <button type="button" onClick={() => navigate(1)}>
+                  {labels.next}
+                </button>
+              )}
             </div>
           </div>
         </div>
