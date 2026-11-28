@@ -5,7 +5,6 @@ import assemblee from "../assets/images/angels/assemblee.jpg";
 import enfouissement from "../assets/images/angels/enfouissement.jpg";
 import englouti from "../assets/images/angels/englouti.jpg";
 import persistance from "../assets/images/angels/persistance.jpg";
-import recouvrement from "../assets/images/angels/recouvrement.jpg";
 import scan031 from "../assets/images/angels/scan031.jpg";
 import scan059 from "../assets/images/angels/scan059.jpg";
 import seuil from "../assets/images/angels/seuil.jpg";
@@ -19,7 +18,6 @@ export const homeImages = [
   { id: "angels-enfouissement-01", project: "Angels", src: enfouissement, alt: { fr: "Enfouissement", en: "Burial" } },
   { id: "angels-englouti-01", project: "Angels", src: englouti, alt: { fr: "Englouti", en: "Submerged" } },
   { id: "angels-persistance-01", project: "Angels", src: persistance, alt: { fr: "Persistance", en: "Persistence" } },
-  { id: "angels-recouvrement-01", project: "Angels", src: recouvrement, alt: { fr: "Recouvrement", en: "Covering" } },
   { id: "angels-scan031", project: "Angels", src: scan031, alt: { fr: "Photographie 031", en: "Photograph 031" } },
   { id: "angels-scan059", project: "Angels", src: scan059, alt: { fr: "Photographie 059", en: "Photograph 059" } },
   { id: "angels-seuil-01", project: "Angels", src: seuil, alt: { fr: "Seuil", en: "Threshold" } },

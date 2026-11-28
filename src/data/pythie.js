@@ -1,12 +1,12 @@
 import apparition from "../assets/images/angels/apparition.jpg";
-import recouvrement from "../assets/images/angels/recouvrement.jpg";
+import enfouissement from "../assets/images/angels/enfouissement.jpg";
 import scan031 from "../assets/images/angels/scan031.jpg";
 import scan059 from "../assets/images/angels/scan059.jpg";
 import veille from "../assets/images/angels/veille.jpg";
 
 const images = [
   { id: "pythie-apparition", src: apparition, orientation: "portrait", legend: { fr: "Apparition", en: "Apparition" }, alt: { fr: "Figure dressée dans un paysage boisé.", en: "Standing figure in a wooded landscape." } },
-  { id: "pythie-recouvrement", src: recouvrement, orientation: "landscape", legend: { fr: "Recouvrement", en: "Covering" }, alt: { fr: "Paysage et matière végétale, photographie du projet Pythie.", en: "Landscape and vegetal matter, photograph from the Pythie project." } },
+  { id: "pythie-enfouissement-01", src: enfouissement, orientation: "landscape", legend: { fr: "enfouissement", en: "Covering" }, alt: { fr: "Paysage et matière végétale, photographie du projet Pythie.", en: "Landscape and vegetal matter, photograph from the Pythie project." } },
   { id: "pythie-scan031", src: scan031, orientation: "landscape", legend: { fr: "Fragment", en: "Fragment" }, alt: { fr: "Fragment photographique issu de la recherche Pythie.", en: "Photographic fragment from the Pythie research." } },
   { id: "pythie-scan059", src: scan059, orientation: "landscape", legend: { fr: "Seuil", en: "Threshold" }, alt: { fr: "Paysage photographique issu de la recherche Pythie.", en: "Landscape photograph from the Pythie research." } },
   { id: "pythie-veille", src: veille, orientation: "portrait", legend: { fr: "Veille", en: "Watch" }, alt: { fr: "Figure verticale dans un paysage naturel.", en: "Vertical figure in a natural landscape." } },
