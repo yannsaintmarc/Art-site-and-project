@@ -106,8 +106,8 @@ const sequence = [
     },
   },
   {
-    id: "angels-assemblee-01",
-    series: "assemblee",
+    id: "angels-persistance-01",
+    series: "persistance",
     isCover: true,
     src: persistance,
     legend: { fr: "Persistance", en: "Persistence" },
