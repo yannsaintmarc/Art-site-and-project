@@ -1,99 +1,10 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+@import "./base.css";
 
-html {
-  -webkit-text-size-adjust: 100%;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+@import "./layout.css";
 
-body {
-  min-width: 320px;
-  min-height: 100vh;
-  margin: 0;
-  font-family: Avenir, "Avenir Next", "Helvetica Neue", Arial, sans-serif;
-  font-size: clamp(17px, 1.1vw + 14px, 19px);
-  line-height: 1.7;
-  color: #111;
-  background: #fff;
-}
+@import "./images.css";
 
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
 
-#root {
-  min-height: 100vh;
-}
-
-p {
-  max-width: 65ch;
-}
-
-.container {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 3rem 1.5rem;
-}
-
-/* Images */
-.image-block {
-  margin: 6rem auto;
-  text-align: center;
-}
-/* Image gallery */
-
-.image-sequence {
-  width: 100%;
-}
-
-.image-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
-  align-items: start;
-}
-
-.image-block {
-  margin: 0;
-  text-align: center;
-}
-
-.image-trigger {
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: zoom-in;
-}
-
-.image-trigger img {
-  display: block;
-  width: 100%;
-  height: auto;
-  pointer-events: auto;
-}
-
-.image-trigger:focus-visible {
-  outline: 2px solid #111;
-  outline-offset: 5px;
-}
-
-.image-block figcaption {
-  margin-top: 0.6rem;
-  font-size: 0.8rem;
-  line-height: 1.4;
-  color: #666;
-}
 
 /* Lightbox */
 
@@ -167,10 +78,7 @@ p {
 /* Responsive gallery */
 
 @media (max-width: 640px) {
-  .image-grid {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
+  
 
   .lightbox {
     padding: 1rem;
@@ -180,26 +88,7 @@ p {
     gap: 0.6rem;
   }
 }
-.image-block img {
-  width: 100%;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-}
 
-.image-trigger {
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: zoom-in;
-}
-
-.image-trigger:focus-visible {
-  outline: 2px solid #111;
-  outline-offset: 6px;
-}
 
 /* (Optionnel) si tu veux un overlay, il faut position: relative sur .image-block
 .image-block { position: relative; }
