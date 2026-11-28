@@ -10,7 +10,9 @@ import vestige from "../assets/images/angels/vestige.jpg";
 
 const sequence = [
   {
-    id: 1,
+    id: "angels-englouti-01",
+    series: null,
+    isCover: true,
     src: englouti,
     legend: null,
     orientation: "portrait",
@@ -20,7 +22,9 @@ const sequence = [
     },
   },
   {
-    id: 2,
+    id: "angels-assemblee-01",
+    series: "assemblee",
+    isCover: true,
     src: assemblee,
     legend: { fr: "Assemblée", en: "Assembly" },
     orientation: "portrait",
@@ -30,7 +34,9 @@ const sequence = [
     },
   },
   {
-    id: 3,
+    id: "angels-abri-01",
+    series: "abri",
+    isCover: true,
     src: abri,
     legend: { fr: "Abri", en: "Shelter" },
     orientation: "landscape",
@@ -40,7 +46,9 @@ const sequence = [
     },
   },
   {
-    id: 4,
+    id: "angels-enfouissement-01",
+    series: "enfouissement",
+    isCover: true,
     src: enfouissement,
     legend: { fr: "Enfouissement", en: "Burial" },
     orientation: "landscape",
@@ -50,7 +58,9 @@ const sequence = [
     },
   },
   {
-    id: 5,
+    id: "angels-seuil-01",
+    series: "seuil",
+    isCover: true,
     src: seuil,
     legend: { fr: "Seuil", en: "Threshold" },
     orientation: "portrait",
@@ -60,7 +70,9 @@ const sequence = [
     },
   },
   {
-    id: 6,
+    id: "angels-apparition-01",
+    series: "apparition",
+    isCover: true,
     src:  apparition,
     legend: { fr: "Apparition", en: "Apparition" },
     orientation: "portrait",
@@ -70,7 +82,9 @@ const sequence = [
     },
   },
   {
-    id: 7,
+    id: "angels-vestige-01",
+    series: "vestige",
+    isCover: true,
     src: vestige,
     legend: { fr: "Vestige", en: "Vestige" },
     orientation: "portrait",
@@ -80,7 +94,9 @@ const sequence = [
     },
   },
   {
-    id: 8,
+    id: "angels-veille-01",
+    series: "veille",
+    isCover: true,
     src: veille,
     legend: { fr: "Veille", en: "Watch" },
     orientation: "portrait",
@@ -90,7 +106,9 @@ const sequence = [
     },
   },
   {
-    id: 9,
+    id: "angels-assemblee-01",
+    series: "assemblee",
+    isCover: true,
     src: persistance,
     legend: { fr: "Persistance", en: "Persistence" },
     orientation: "landscape",
