@@ -1,12 +1,5 @@
-
-
 /* Images */
-.image-block {
-  margin: 6rem auto;
-  text-align: center;
-}
 
-/* Image gallery */
 .image-sequence {
   width: 100%;
 }
@@ -42,7 +35,7 @@
 
 .image-trigger:focus-visible {
   outline: 2px solid #111;
-  outline-offset: 5px;
+  outline-offset: 6px;
 }
 
 .image-block figcaption {
@@ -52,33 +45,8 @@
   color: #666;
 }
 
-  .image-block img {
-  width: 100%;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-}
+/* Protection des images */
 
-.image-trigger {
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: zoom-in;
-}
-
-.image-trigger:focus-visible {
-  outline: 2px solid #111;
-  outline-offset: 6px;
-}
-
-/* (Optionnel) si tu veux un overlay, il faut position: relative sur .image-block
-.image-block { position: relative; }
-.image-block::after { ... }
-*/
-
-/* deactivate right-click (attention: ça désactive aussi les clics sur images) */
 img {
   user-select: none;
   pointer-events: none;
