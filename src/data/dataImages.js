@@ -13,16 +13,16 @@ import veille from "../assets/images/angels/veille.jpg";
 import vestige from "../assets/images/angels/vestige.jpg";
 
 export const homeImages = [
-  { id: "angels-abri", project: "Angels", src: abri, alt: { fr: "Abri", en: "Shelter" } },
-  { id: "angels-apparition", project: "Angels", src: apparition, alt: { fr: "Apparition", en: "Apparition" } },
-  { id: "angels-assemblee", project: "Angels", src: assemblee, alt: { fr: "Assemblée", en: "Assembly" } },
-  { id: "angels-enfouissement", project: "Angels", src: enfouissement, alt: { fr: "Enfouissement", en: "Burial" } },
-  { id: "angels-englouti", project: "Angels", src: englouti, alt: { fr: "Englouti", en: "Submerged" } },
-  { id: "angels-persistance", project: "Angels", src: persistance, alt: { fr: "Persistance", en: "Persistence" } },
-  { id: "angels-recouvrement", project: "Angels", src: recouvrement, alt: { fr: "Recouvrement", en: "Covering" } },
+  { id: "angels-abri-01", project: "Angels", src: abri, alt: { fr: "Abri", en: "Shelter" } },
+  { id: "angels-apparition-01", project: "Angels", src: apparition, alt: { fr: "Apparition", en: "Apparition" } },
+  { id: "angels-assemblee-01", project: "Angels", src: assemblee, alt: { fr: "Assemblée", en: "Assembly" } },
+  { id: "angels-enfouissement-01", project: "Angels", src: enfouissement, alt: { fr: "Enfouissement", en: "Burial" } },
+  { id: "angels-englouti-01", project: "Angels", src: englouti, alt: { fr: "Englouti", en: "Submerged" } },
+  { id: "angels-persistance-01", project: "Angels", src: persistance, alt: { fr: "Persistance", en: "Persistence" } },
+  { id: "angels-recouvrement-01", project: "Angels", src: recouvrement, alt: { fr: "Recouvrement", en: "Covering" } },
   { id: "angels-scan031", project: "Angels", src: scan031, alt: { fr: "Photographie 031", en: "Photograph 031" } },
   { id: "angels-scan059", project: "Angels", src: scan059, alt: { fr: "Photographie 059", en: "Photograph 059" } },
-  { id: "angels-seuil", project: "Angels", src: seuil, alt: { fr: "Seuil", en: "Threshold" } },
-  { id: "angels-veille", project: "Angels", src: veille, alt: { fr: "Veille", en: "Vigil" } },
+  { id: "angels-seuil-01", project: "Angels", src: seuil, alt: { fr: "Seuil", en: "Threshold" } },
+  { id: "angels-veille01", project: "Angels", src: veille, alt: { fr: "Veille", en: "Vigil" } },
   { id: "angels-vestige", project: "Angels", src: vestige, alt: { fr: "Vestige", en: "Remains" } },
 ];
