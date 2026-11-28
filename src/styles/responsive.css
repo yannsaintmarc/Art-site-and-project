@@ -1,8 +1,7 @@
 /* Responsive gallery */
 
 @media (max-width: 640px) {
-  
-    .image-grid {
+  .image-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
