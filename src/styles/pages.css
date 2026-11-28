@@ -1,0 +1,46 @@
+/* Bio */
+.bio-page section {
+  margin: 3rem 0;
+}
+
+.bio-page h3 {
+  font-weight: normal;
+  margin-bottom: 1rem;
+}
+
+.axes {
+  white-space: pre-line;
+}
+
+.positioning {
+  margin-top: 4rem;
+  font-style: italic;
+  color: #333;
+}
+
+/* Works */
+.works-page section {
+  margin: 4rem 0;
+}
+
+.work-item {
+  margin-bottom: 2.5rem;
+}
+
+.work-item h4 {
+  font-weight: normal;
+  margin-bottom: 0.5rem;
+}
+
+.languages {
+  white-space: pre-line;
+}
+
+.works-page ul {
+  list-style: none;
+  padding: 0;
+}
+
+.works-page li::before {
+  content: "— ";
+}

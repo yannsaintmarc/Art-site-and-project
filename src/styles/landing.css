@@ -1,0 +1,66 @@
+/* Landing Page */
+.landing {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.landing img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.landing-overlay {
+  position: absolute;
+  bottom: 10%;
+  left: 10%;
+  color: white;
+}
+
+.landing-overlay h1 {
+  font-weight: normal;
+  letter-spacing: 0.05em;
+}
+
+.landing-overlay a {
+  color: white;
+  text-decoration: none;
+  margin-right: 1.5rem;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: normal;
+}
+
+.site-nav a {
+  margin-right: 0; /* on passe en gap */
+}
+
+.burger-lines {
+  display: inline-block;
+  width: 22px;
+  height: 2px;
+  background: #111;
+  position: relative;
+}
+
+.burger-lines::before,
+.burger-lines::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 22px;
+  height: 2px;
+  background: #111;
+}
+
+.burger-lines::before {
+  top: -7px;
+}
+
+.burger-lines::after {
+  top: 7px;
+}

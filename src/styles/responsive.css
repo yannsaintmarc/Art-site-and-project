@@ -1,0 +1,111 @@
+/* Responsive gallery */
+
+@media (max-width: 640px) {
+  
+    .image-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .lightbox {
+    padding: 1rem;
+  }
+
+  .lightbox-controls {
+    gap: 0.6rem;
+  }
+}
+
+/* Navigation mobile et tablette */
+
+@media (max-width: 900px) {
+  .header-inner {
+    padding: 0.75rem 1rem;
+  }
+
+  .burger {
+    display: inline-block;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.98);
+    border-bottom: 1px solid #ddd;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .nav-dropdown-menu {
+    position: static;
+    min-width: 0;
+    margin-top: 0.75rem;
+    padding: 0 0 0 1rem;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .lang-switch {
+    margin-top: 0.25rem;
+  }
+}
+
+/* Lightbox on short landscape screens */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .lightbox {
+    padding: 0.5rem;
+  }
+
+  .lightbox-content {
+    max-width: 96vw;
+    max-height: calc(100vh - 1rem);
+  }
+
+  .lightbox-content img {
+    max-width: 96vw;
+    max-height: calc(100vh - 6rem);
+  }
+
+  .lightbox-content p {
+    margin: 0.3rem 0;
+  }
+
+  .lightbox-controls {
+    flex-shrink: 0;
+    gap: 0.6rem;
+    margin-top: 0.3rem;
+  }
+
+  .lightbox-controls button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Dynamic viewport support for mobile browsers */
+
+@supports (height: 100dvh) {
+  @media (max-height: 500px) and (orientation: landscape) {
+    .lightbox-content {
+      max-height: calc(100dvh - 1rem);
+    }
+
+    .lightbox-content img {
+      max-height: calc(100dvh - 6rem);
+    }
+  }
+}
