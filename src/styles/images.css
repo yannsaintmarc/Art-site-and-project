@@ -11,6 +11,13 @@
   width: 100%;
 }
 
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
 .image-block {
   margin: 0;
   text-align: center;
@@ -28,7 +35,8 @@
 .image-trigger img {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   pointer-events: auto;
 }
 
@@ -43,11 +51,6 @@
   line-height: 1.4;
   color: #666;
 }
-
-.image-grid {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
 
   .image-block img {
   width: 100%;
