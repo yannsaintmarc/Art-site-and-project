@@ -121,8 +121,8 @@ const sequence = [
 
 export const angelsContent = {
   fr: {
-    quote: "Le monde est un texte en devenir.",
-    quoteAuthor: "Kenneth White",
+    quote: "«Au-delà du paysage physique, esthétique, il y a le paysage mental, qui est en étroit rapport avec le premier ( en fait, les deux s'interpénètrent )».",
+    quoteAuthor: " Kenneth White, Le chemin des crêtes, avec Stevenson dans les Cévennes.",
     title: "ANGELS",
     intro: `ANGELS est un projet de recherche artistique développé sur une dizaine d’années. Il explore la persistance de figures mythologiques dans des paysages contemporains marqués par la transformation, l’effacement et la mémoire.
 
@@ -133,8 +133,8 @@ La résidence est pensée comme un espace d’attention, permettant une explorat
     sequence,
   },
   en: {
-    quote: "The world is a text in the making.",
-    quoteAuthor: "Kenneth White",
+    quote: "Beyond the physical, aesthetic landscape, there lies the mental landscape, which is closely linked to the former (in fact, the two interpenetrate).",
+    quoteAuthor: "Kenneth White, The High Line: With Stevenson in the Cévennes",
     title: "ANGELS",
     intro: `ANGELS is a long-term artistic research project developed over more than a decade. It explores the persistence of mythological figures within contemporary landscapes shaped by transformation, erasure, and memory.
 
