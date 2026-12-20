@@ -59,8 +59,8 @@ export default function Header() {
               <Link to={`/${lang}/Pythie`} onClick={closeMenu}>
                 Pythie
               </Link>
-              <Link to={`/${lang}/Item1`} onClick={closeMenu}>
-                Item 1
+              <Link to={`/${lang}/Ecorces`} onClick={closeMenu}>
+                Ecorces
               </Link>
               <Link to={`/${lang}/Item2`} onClick={closeMenu}>
                 Item 2

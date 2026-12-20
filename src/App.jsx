@@ -8,7 +8,7 @@ import Angels from "./pages/Angels";
 import Pythie from "./pages/Pyhie";
 import Archives from "./pages/Archives";
 import CV from "./pages/CV";
-import Item1 from "./pages/Item1";
+import Ecorces from "./pages/Ecorces";
 import Item2 from "./pages/Item2";
 import Legal from "./pages/Legal";
 import LangLayout from "./layouts/LangLayout";
@@ -27,7 +27,7 @@ export default function App() {
             <Route path="Bio" element={<Bio />} />
             <Route path="Angels" element={<Angels />} />
             <Route path="Pythie" element={<Pythie />} />
-            <Route path="Item1" element={<Item1 />} />
+            <Route path="Ecorces" element={<Ecorces />} />
             <Route path="Item2" element={<Item2 />} />
             <Route path="Archives" element={<Archives />} />
             <Route path="CV" element={<CV />} />
