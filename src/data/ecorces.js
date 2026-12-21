@@ -4,7 +4,7 @@ const images = [
   { id: "ecorces-apparition", src: apparition, orientation: "portrait", legend: { fr: "Apparition", en: "Apparition" }, alt: { fr: "Figure dressée dans un paysage boisé.", en: "Standing figure in a wooded landscape." } },
 ];
 
-export const ecorceContent = {
+export const ecorcesContent = {
   fr: {
     title: "ECORCES",
     kicker: "Projet en cours",

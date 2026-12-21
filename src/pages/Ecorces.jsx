@@ -1,16 +1,19 @@
 import useLang from "../hooks/useLang";
+import { ecorcesContent } from "../data/ecorces";
 
 export default function Ecorces() {
   const lang = useLang();
+  const content = ecorcesContent[lang] ?? ecorcesContent.fr;
 
-  return (
-    <article>
-      <h2>Ecorces</h2>
-      <p>
-        {lang === "en"
-          ? "Ecorces"
-          : "Barks"}
-      </p>
+    return (
+    <article className="project-page ecorces-page">
+      <header className="project-header">
+        <p className="project-kicker">{content.kicker}</p>
+        <h2>{content.title}</h2>
+      </header>
+      <TextBlock text={content.intro} className="project-intro" />
+      <ImageSequence sequence={content.sequence} lang={lang} />
+      <TextBlock text={content.residence} className="project-conclusion" />
     </article>
   );
 }
