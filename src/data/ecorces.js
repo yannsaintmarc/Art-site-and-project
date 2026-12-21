@@ -8,7 +8,7 @@ export const ecorcesContent = {
   fr: {
     title: "ECORCES",
     kicker: "Projet en cours",
-    intro: `Les objets du réel prennent parfois, au détour d’un sentier, par la magie d’un rai de lumière, ou encore par leur présence incongrue dans le paysage des atours mystérieux.Peu importe leur forme initiale, celle ci s’efface derrière leur toute nouvelle incarnation, et transcendent leur condition modeste.
+    intro: `Les objets du réel prennent parfois, au détour d’un sentier, par la magie d’un rai de lumière, ou encore par leur présence incongrue dans le paysage des atours mystérieux. Peu importe leur forme initiale, celle ci s’efface derrière leur toute nouvelle incarnation, et transcendent leur condition modeste.
 
 Par le biais du geste de détournement, du déplacement et du recouvrement, ces objets choisis au hasard, deviennent autant de nouvelle idoles, encore inconnues, qui attendent les rites qui les feront exister.
 

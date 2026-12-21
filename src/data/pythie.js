@@ -16,7 +16,7 @@ export const pythieContent = {
   fr: {
     title: "PYTHIE",
     kicker: "Projet en cours",
-    intro: `PYTHIE est un dispositif informatique parodiquequi permet à l'utilisateur de poser des questions et auxquelles le programme répond par des aphorismes ou par des plaisanteries.
+    intro: `PYTHIE est un dispositif informatique parodique qui permet à l'utilisateur de poser des questions et auxquelles le programme répond par des aphorismes ou par des plaisanteries.
 La Pythie vient questionner notre rapport à la croyance et la manière dont les formes de divination perdurent, au travers de l'usage de systèmes informatisés, dans une métamorphose continuelle de la parole d'autorité.
 Les images présentées ici sont des repères provisoires. Elles seront remplacées par les œuvres définitives et accompagnées de leurs informations de production.`,
     residence: `La page est pensée comme un espace de travail : une suite ouverte de photographies, de fragments et de textes. Elle pourra évoluer avec le projet, sans figer trop tôt son récit.`,

@@ -17,7 +17,7 @@ export default function Legal() {
           </p>
 
           <p>
-            Contact: <a href="mailto:contact@email.com">contact@email.com</a>
+            Contact: <a href="yann.saintmarc@gmail.com">yann.saintmarc@gmail.com</a>
           </p>
 
           <h3>Intellectual property</h3>
@@ -59,7 +59,7 @@ export default function Legal() {
           </p>
 
           <p>
-            Contact : <a href="mailto:contact@email.com">contact@email.com</a>
+            Contact : <a href="mailto:yann.saintmarc@gmail.com">yann.saintmarc@gmail.com</a>
           </p>
 
           <h3>Propriété intellectuelle</h3>

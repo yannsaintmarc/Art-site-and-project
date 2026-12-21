@@ -1,7 +1,8 @@
 import useLang from "../hooks/useLang";
+import { ecorcesContent } from "../data/ecorces";
+
 import ImageSequence from "../components/ImageSequence";
 import TextBlock from "../components/TextBlock";
-import { ecorcesContent } from "../data/ecorces";
 
 export default function Ecorces() {
   const lang = useLang();

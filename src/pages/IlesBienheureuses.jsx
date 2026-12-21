@@ -1,7 +1,8 @@
 import useLang from "../hooks/useLang";
+import { ilesContent } from "../data/ilesbienheureuses";
+
 import ImageSequence from "../components/ImageSequence";
 import TextBlock from "../components/TextBlock";
-import { ilesContent } from "../data/ilesbienheureuses";
 
 export default function IlesBienheureuses() {
   const lang = useLang();
