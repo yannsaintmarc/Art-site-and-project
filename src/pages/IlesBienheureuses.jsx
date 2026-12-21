@@ -1,5 +1,5 @@
 import useLang from "../hooks/useLang";
-import { ilesContent } from "../data/ilesbienheureuses";
+import { ilesContent } from "../data/iles";
 
 import ImageSequence from "../components/ImageSequence";
 import TextBlock from "../components/TextBlock";
