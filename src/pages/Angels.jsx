@@ -1,4 +1,3 @@
-import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
 import { angelsContent } from "../data/angels";
 
@@ -7,13 +6,6 @@ import TextBlock from "../components/TextBlock";
 
 export default function Angels() {
   const lang = useLang();
-
-
-  // optionnel mais propre : si l'URL n'est ni fr ni en, on renvoie vers fr
-  if (lang !== "fr" && lang !== "en") {
-    return <Navigate to="/fr/Angels" replace />;
-  }
-
   const content = angelsContent[lang] ?? angelsContent.fr;
 
   return (

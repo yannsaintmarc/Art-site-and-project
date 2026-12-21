@@ -1,16 +1,10 @@
-import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
 import ImageSequence from "../components/ImageSequence";
 import TextBlock from "../components/TextBlock";
-import { ilesContent } from "../data/IlesBienheureuses";
+import { ilesContent } from "../data/ilesbienheureuses";
 
 export default function IlesBienheureuses() {
   const lang = useLang();
-
-  // optionnel mais propre : si l'URL n'est ni fr ni en, on renvoie vers fr
-  if (lang !== "fr" && lang !== "en") {
-    return <Navigate to="/fr/IlesBienheureuses" replace />;
-  }
   const content = ilesContent[lang] ?? ilesContent.fr;
 
     return (

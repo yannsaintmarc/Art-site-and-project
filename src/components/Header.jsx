@@ -25,7 +25,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <h1 className="site-title"><Link to={`/Home`}>Yann Saint-Marc</Link></h1>
+        <h1 className="site-title"><Link to={`/${lang}`}>Yann Saint-Marc</Link></h1>
 
         <button
           className="burger"

@@ -6,11 +6,6 @@ import { pythieContent } from "../data/pythie";
 
 export default function Pythie() {
   const lang = useLang();
-
-  // optionnel mais propre : si l'URL n'est ni fr ni en, on renvoie vers fr
-  if (lang !== "fr" && lang !== "en") {
-    return <Navigate to="/fr/Pythie" replace />;
-  }
   const content = pythieContent[lang] ?? pythieContent.fr;
 
   return (
