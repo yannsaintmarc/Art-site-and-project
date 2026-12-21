@@ -9,7 +9,7 @@ import Pythie from "./pages/Pyhie";
 import Archives from "./pages/Archives";
 import CV from "./pages/CV";
 import Ecorces from "./pages/Ecorces";
-import Item2 from "./pages/IlesBienheureuses";
+import IlesBienheureuses from "./pages/IlesBienheureuses";
 import Legal from "./pages/Legal";
 import LangLayout from "./layouts/LangLayout";
 
