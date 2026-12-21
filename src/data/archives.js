@@ -46,7 +46,6 @@ Totems reflects on vestiges, signs, and the persistence of forms.`,
     ],
     resources: [
       "Download the artistic dossier (PDF)",
-      "WordPress website",
     ],
   },
 };
