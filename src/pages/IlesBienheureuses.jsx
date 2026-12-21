@@ -1,11 +1,11 @@
 import useLang from "../hooks/useLang";
 
-export default function Item2() {
+export default function IlesBienheureuses() {
   const lang = useLang();
 
   return (
     <article>
-      <h2>Item 2</h2>
+      <h2>Iles Bienheureuses</h2>
       <p>
         {lang === "en"
           ? "Project page coming soon."
