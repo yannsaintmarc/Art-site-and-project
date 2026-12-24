@@ -1,7 +1,17 @@
-import apparition from "../assets/images/angels/apparition.jpg";
+import ecorces from "../assets/images/ecorces/Ecorces.jpg";
+import ecorces2 from "../assets/images/ecorces/Ecorces2.jpg";
+import Goldenrelics from "../assets/images/ecorces/GoldenRelics.jpg";
+import sansTitre from "../assets/images/ecorces/IMG_5433.jpg";
+import sansTitre2 from "../assets/images/ecorces/IMG_5446.jpg";
+import sansTitre3 from "../assets/images/ecorces/IMG_5482.jpg";
 
 const images = [
-  { id: "ecorces-apparition", src: apparition, orientation: "portrait", legend: { fr: "Apparition", en: "Apparition" }, alt: { fr: "Figure dressée dans un paysage boisé.", en: "Standing figure in a wooded landscape." } },
+  { id: "ecorces", src: ecorces, orientation: "landscape", legend: { fr: "Ecorces", en: "Barks" }, alt: { fr: "Dessins au crayon et papiers dorés collés. 2026", en: "Pencil drawings and golden papers stuck together.2026" } },
+  { id: "ecorces2", src: ecorces2, orientation: "landscape", legend: { fr: "Ecorces2", en: "Barks2" }, alt: { fr: "Dessins au crayon et papiers dorés collés.2026", en: "Pencil drawings and golden papers stuck together.2026 " } },
+  { id: "GoldenRelics", src: Goldenrelics, orientation: "landscape", legend: { fr: "reliques dorées", en: "Golden Relics" }, alt: { fr: "Dessins à la craie et graphite. 2026", en: "Chalk and graphite drawings. 2026" } },
+  { id: "sans titre", src: sansTitre, orientation: "portrait", legend: { fr: "sans titre", en: "Untitled" }, alt: { fr: "photographie numérique. 2026", en: "Pencil drawings and golden papers stuck together. 2026" } },
+  { id: "sans titre 2", src: sansTitre2, orientation: "portrait", legend: { fr: "sans titre 2", en: "Untitled 2" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
+  { id: "sans titre 3", src: sansTitre3, orientation: "portrait", legend: { fr: "sans titre 3", en: "Untitled 3" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
 ];
 
 export const ecorcesContent = {
