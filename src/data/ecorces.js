@@ -4,6 +4,9 @@ import Goldenrelics from "../assets/images/ecorces/GoldenRelics.jpg";
 import sansTitre from "../assets/images/ecorces/IMG_5433.jpg";
 import sansTitre2 from "../assets/images/ecorces/IMG_5446.jpg";
 import sansTitre3 from "../assets/images/ecorces/IMG_5482.jpg";
+import sansTitre4 from "../assets/images/ecorces/IMG_5493.jpg";
+import sansTitre5 from "../assets/images/ecorces/IMG_5499.jpg";
+import sansTitre6 from "../assets/images/ecorces/IMG_5518.jpg";
 
 const images = [
   { id: "ecorces", src: ecorces, orientation: "landscape", legend: { fr: "Ecorces", en: "Barks" }, alt: { fr: "Dessins au crayon et papiers dorés collés. 2026", en: "Pencil drawings and golden papers stuck together.2026" } },
@@ -12,6 +15,9 @@ const images = [
   { id: "sans titre", src: sansTitre, orientation: "portrait", legend: { fr: "sans titre", en: "Untitled" }, alt: { fr: "photographie numérique. 2026", en: "Pencil drawings and golden papers stuck together. 2026" } },
   { id: "sans titre 2", src: sansTitre2, orientation: "portrait", legend: { fr: "sans titre 2", en: "Untitled 2" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
   { id: "sans titre 3", src: sansTitre3, orientation: "portrait", legend: { fr: "sans titre 3", en: "Untitled 3" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
+  { id: "sans titre 4", src: sansTitre4, orientation: "portrait", legend: { fr: "sans titre 4", en: "Untitled 4" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
+  { id: "sans titre 5", src: sansTitre5, orientation: "portrait", legend: { fr: "sans titre 5", en: "Untitled 5" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
+  { id: "sans titre 6", src: sansTitre6, orientation: "portrait", legend: { fr: "sans titre 6", en: "Untitled 6" }, alt: { fr: "photographie numérique. 2026", en: "Digital photography. 2026" } },
 ];
 
 export const ecorcesContent = {
