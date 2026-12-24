@@ -1,15 +1,8 @@
-import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
 import { bioContent } from "../data/bio";
 
 export default function Bio() {
   const lang = useLang();
-
-  // optionnel : garde-fou
-  if (lang !== "fr" && lang !== "en") {
-    return <Navigate to="/fr/Bio" replace />;
-  }
-
   const data = bioContent[lang] ?? bioContent.fr;
 
   return (

@@ -2,13 +2,18 @@
 
 This is all my web art projects and artwork site
 
-## Angels
-
-My portfolio in React/Vite. In progress actually.
-
 ## Art projects
 
+My portfolio in React/Vite. In progress actually.
 My work in progress and experiments with Python, and scientific data. More explanations soon.
+
+### Angels and Ruins
+
+My +10 years old works with figures of presence and persistance of images and myths in our moderns landscapes.
+
+### Ecorces ( Barks )
+
+My experiments and work around unknown gods and mythical figures in landscape, and what could be the power of natural elements thought images .
 
 ### Pythie
 

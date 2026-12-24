@@ -13,7 +13,7 @@ export default function Legal() {
           <p>
             Yann Saint-Marc<br />
             Visual artist<br />
-            France
+            Saint-Martin-des-Champs, France
           </p>
 
           <p>
@@ -55,7 +55,7 @@ export default function Legal() {
           <p>
             Yann Saint-Marc<br />
             Artiste plasticien<br />
-            France
+            Saint-Martin-des-Champs,France
           </p>
 
           <p>
