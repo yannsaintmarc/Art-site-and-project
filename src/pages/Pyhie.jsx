@@ -1,4 +1,3 @@
-import { Navigate } from "react-router-dom";
 import useLang from "../hooks/useLang";
 import ImageSequence from "../components/ImageSequence";
 import TextBlock from "../components/TextBlock";

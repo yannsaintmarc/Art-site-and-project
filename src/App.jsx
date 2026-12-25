@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Bio from "./pages/Bio";
 import Angels from "./pages/Angels";
+import Ruins from "./pages/Ruins";
 import Pythie from "./pages/Pyhie";
 import Archives from "./pages/Archives";
 import CV from "./pages/CV";
@@ -26,6 +27,7 @@ export default function App() {
             <Route index element={<Home />} />
             <Route path="Bio" element={<Bio />} />
             <Route path="Angels" element={<Angels />} />
+            <Route path="Ruins" element={<Ruins />} />
             <Route path="Pythie" element={<Pythie />} />
             <Route path="Ecorces" element={<Ecorces />} />
             <Route path="IlesBienheureuses" element={<IlesBienheureuses />} />
