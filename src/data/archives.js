@@ -21,7 +21,6 @@ Totems s’inscrit dans une réflexion sur les vestiges, les signes et la persis
     ],
     resources: [
       "Télécharger le dossier artistique (PDF)",
-      "Site WordPress",
     ],
   },
   en: {
@@ -45,7 +44,7 @@ Totems reflects on vestiges, signs, and the persistence of forms.`,
       },
     ],
     resources: [
-      "Download the artistic dossier (PDF)",
+      "Download the artistic statement (PDF)",
     ],
   },
 };
