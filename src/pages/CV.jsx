@@ -11,22 +11,22 @@ export default function CV() {
 
       <section>
         <h3>{data.labels.formation}</h3>
-        <p>{data.formation}</p>
+        <p className="cv-text">{data.formation}</p>
       </section>
 
       <section>
         <h3>{data.labels.projects}</h3>
-        <p>{data.projects}</p>
+        <p className="cv-text">{data.projects}</p>
       </section>
 
       <section>
         <h3>{data.labels.residences}</h3>
-        <p>{data.residences}</p>
+        <p className="cv-text">{data.residences}</p>
       </section>
 
       <section>
         <h3>{data.labels.languages}</h3>
-        <p className="languages">{data.languages}</p>
+        <p className="cv-text">{data.languages}</p>
       </section>
     </article>
   );

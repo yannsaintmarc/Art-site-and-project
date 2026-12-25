@@ -44,3 +44,7 @@
 .works-page li::before {
   content: "— ";
 }
+
+.cv-text {
+  white-space: pre-line;
+}

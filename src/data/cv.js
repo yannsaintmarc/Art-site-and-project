@@ -8,18 +8,19 @@ export const cvContent = {
       residences: "Résidences & recherches",
       languages: "Langues",
     },
-    formation: `Études supérieures en arts plastiques et photographie\n
-    1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper\n
+    formation: `Études supérieures en arts plastiques et photographie
+    1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.
     1993 : CESAP, EESBA, Quimper.
-    2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes`,
-    projects: `2014 - 2025 : "Angels", projet photographique au long cours 2025 : "Angels-ruines"\n
-    Depuis 2026 : "écorces"; "Pyhie"`,
+    2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes.`,
+    projects: `2014 - 2025 : "Angels", projet photographique au long cours 2025 : "Angels-ruines"
+    Depuis 2026 : "Ecorces"; "Pythie"`,
     residences: `Recherches artistiques indépendantes en France.`,
     languages: `Français : langue maternelle
     Anglais : niveau professionnel`,
   },
   en: {
-    title: "CV",
+    title: `YANN SAINT-MARC
+    Born in 1970 in La Rochelle (France)`,
     labels: {
       formation: "Education",
       projects: "Projects",
@@ -28,12 +29,12 @@ export const cvContent = {
     },
     formation: `Higher education in visual arts and photography.
 
-    1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper\n
-    1993 : CESAP, EESBA, Quimper.\n
+    1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.
+    1993 : CESAP, EESBA, Quimper.
     2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes`,
-    projects: `2014 - 2025 : "Angels", long-term photographic project\n
-    2025 : "Angels-ruines"\n
-    Since 2026 : "écorces"; "Pyhie"`,
+    projects: `2014 - 2025 : "Angels", long-term photographic project
+    2025 : "Angels-ruines"
+    Since 2026 : "Ecorces"; "Pythie"`,
     residences: "Independent artistic research projects in France.",
     languages: `French: native
     English: professional proficiency`,
