@@ -1,16 +1,23 @@
 export const cvContent = {
   fr: {
-    title: "CV",
+    title: `YANN SAINT-MARC
+    Né en 1970 à La Rochelle (Charente-maritime)`,
     labels: {
       formation: "Formation",
       projects: "Projets",
       residences: "Résidences & recherches",
       languages: "Langues",
     },
-    formation: "Études supérieures en arts plastiques et photographie.",
-    projects: "ANGELS — projet de recherche artistique au long cours.",
-    residences: "Recherches artistiques indépendantes en France.",
-    languages: "Français : langue maternelle\nAnglais : niveau professionnel",
+    formation: `Études supérieures en arts plastiques et photographie
+    989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper
+    1993 : CESAP, EESBA, Quimper.
+
+    2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes`,
+    projects: `2014 - 2025 : "Angels", projet photographique au long cours 2025 : "Angels-ruines"
+    Depuis 2026 : "écorces"; "Pyhie"`,
+    residences: `Recherches artistiques indépendantes en France.`,
+    languages: `Français : langue maternelle
+    Anglais : niveau professionnel`,
   },
   en: {
     title: "CV",
@@ -20,9 +27,16 @@ export const cvContent = {
       residences: "Residencies & research",
       languages: "Languages",
     },
-    formation: "Higher education in visual arts and photography.",
-    projects: "ANGELS — long-term artistic research project.",
+    formation: `Higher education in visual arts and photography.
+
+    1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper
+    1993 : CESAP, EESBA, Quimper.
+
+    2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes`,
+    projects: `2014 - 2025 : "Angels", long-term photographic project 2025 : "Angels-ruines"
+    Since 2026 : "écorces"; "Pyhie"`,
     residences: "Independent artistic research projects in France.",
-    languages: "French: native\nEnglish: professional proficiency",
+    languages: `French: native
+    English: professional proficiency`,
   },
 };
