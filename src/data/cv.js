@@ -13,7 +13,8 @@ export const cvContent = {
     1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.
     1993 : CESAP, EESBA, Quimper.
     2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes.`,
-    projects: `2014 - 2025 : "Angels", projet photographique au long cours 2025 : "Angels-ruines"
+    projects: `2014 - 2025 : "Angels", projet photographique au long cours
+    2025 : "Angels-ruines"
     Depuis 2026 : "Ecorces"; "Pythie"`,
     residences: `Recherches artistiques indépendantes en France.`,
     languages: `Français : langue maternelle
