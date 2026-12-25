@@ -1,14 +1,15 @@
 export const cvContent = {
   fr: {
-    title: `YANN SAINT-MARC
-    Né en 1970 à La Rochelle (Charente-maritime)`,
+    title: `YANN SAINT-MARC`,
     labels: {
+      Birthplace: "Né en 1970 à La Rochelle (Charente-maritime)",
       formation: "Formation",
       projects: "Projets",
       residences: "Résidences & recherches",
       languages: "Langues",
     },
-    formation: `Études supérieures en arts plastiques et photographie
+    formation: `Études supérieures en arts plastiques.
+
     1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.
     1993 : CESAP, EESBA, Quimper.
     2026 : "Formation Conduire son activité d’auteur-ice", 40mcube, Rennes.`,
@@ -19,15 +20,15 @@ export const cvContent = {
     Anglais : niveau professionnel`,
   },
   en: {
-    title: `YANN SAINT-MARC
-    Born in 1970 in La Rochelle (France)`,
+    title: `YANN SAINT-MARC`,
     labels: {
+      Birthplace: "Born in 1970 in La Rochelle (France)",
       formation: "Education",
       projects: "Projects",
       residences: "Residencies & research",
       languages: "Languages",
     },
-    formation: `Higher education in visual arts and photography.
+    formation: `Higher education in visual arts.
 
     1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.
     1993 : CESAP, EESBA, Quimper.
