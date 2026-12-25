@@ -2,12 +2,12 @@ export const cvContent = {
   fr: {
     title: `YANN SAINT-MARC`,
     labels: {
-      Birthplace: "Né en 1970 à La Rochelle (Charente-maritime)",
       formation: "Formation",
       projects: "Projets",
       residences: "Résidences & recherches",
       languages: "Langues",
     },
+    birthplace: "Né en 1970 à La Rochelle (Charente-maritime)",
     formation: `Études supérieures en arts plastiques.
 
     1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.
@@ -22,12 +22,12 @@ export const cvContent = {
   en: {
     title: `YANN SAINT-MARC`,
     labels: {
-      Birthplace: "Born in 1970 in La Rochelle (France)",
       formation: "Education",
       projects: "Projects",
       residences: "Residencies & research",
       languages: "Languages",
     },
+    birthplace: "Born in 1970 in La Rochelle (France)",
     formation: `Higher education in visual arts.
 
     1989–1991 : Diplôme National d’Arts Plastiques (DNAP), EESBA, Quimper.

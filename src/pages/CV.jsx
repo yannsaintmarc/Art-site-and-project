@@ -10,6 +10,11 @@ export default function CV() {
       <h2>{data.title}</h2>
 
       <section>
+        <h3>{data.labels.birthplace}</h3>
+        <p className="cv-text">{data.birthplace}</p>
+      </section>
+
+      <section>
         <h3>{data.labels.formation}</h3>
         <p className="cv-text">{data.formation}</p>
       </section>
