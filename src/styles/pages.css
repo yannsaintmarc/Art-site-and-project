@@ -32,7 +32,7 @@
   margin-bottom: 0.5rem;
 }
 
-.languages {
+.cv-text {
   white-space: pre-line;
 }
 
@@ -43,8 +43,4 @@
 
 .works-page li::before {
   content: "— ";
-}
-
-.cv-text {
-  white-space: pre-line;
 }
