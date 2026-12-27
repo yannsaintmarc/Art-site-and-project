@@ -49,6 +49,7 @@ Un sentier serpentant dans les herbes, un détour de chemin, voici la ruine, ins
 Loin des monuments, admirés, la ruine est celle de nos mains qui s 'agitent, celle de nos machines poussiéreuses et des artefacts silencieux.
 L'appareil est là, enregistrant les images de temps révolus, de bruits depuis longtemps tus.
 La ruine est tout ce qui a été, et persiste à être. Et dans tout cela, un angelot vient faire un détour.`,
+    residence: `Ruines est une suite logique de "Angels" et en prolonge la problématique en venant questionner ce qui reste d'un lieu lorsque sa fonction première a disparu. `,
     sequence: images,
   },
   en: {
@@ -56,6 +57,7 @@ La ruine est tout ce qui a été, et persiste à être. Et dans tout cela, un an
     intro: `Lost in our landscapes, sometimes hidden from view, ruins await. A winding path through the grass, a detour from the road, here is the ruin, insolent, ready to challenge you.
 Far from admired monuments, the ruin is that of our hands that stir, that of our dusty machines and silent artifacts.
 The device is there, recording images of bygone times, of long-silenced noises.The ruin is all that has been, and persists to be. And in all this, a cherub comes to make a detour.`,
+    residence: `Ruins is a logical continuation of "Angels" and extends its theme by questioning what remains of a place when its original function has disappeared.`,
     sequence: images,
   },
 };
