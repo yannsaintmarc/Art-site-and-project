@@ -5,8 +5,6 @@ import socle from "../assets/images/ruines/socle.jpg";
 const images = [
   {
     id: "ruines-fenêtre-01",
-    series: null,
-    isCover: true,
     src: window,
     legend: null,
     orientation: "portrait",
@@ -17,8 +15,6 @@ const images = [
   },
   {
     id: "ruines-métal-01",
-    series: null,
-    isCover: false,
     src: metal,
     legend: null,
     orientation: "portrait",
@@ -29,8 +25,6 @@ const images = [
   },
   {
     id: "ruines-socle-01",
-    series: null,
-    isCover: false,
     src: socle,
     legend: null,
     orientation: "portrait",
