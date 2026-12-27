@@ -56,8 +56,8 @@ export default function Header() {
               <Link to={`/${lang}/Angels`} onClick={closeMenu}>
                 Angels
               </Link>
-              <Link to={`/${lang}/Ruins`} onClick={closeMenu}>
-                Ruins
+              <Link to={`/${lang}/Ruines`} onClick={closeMenu}>
+                Ruines
               </Link>
               <Link to={`/${lang}/Pythie`} onClick={closeMenu}>
                 Pythie
@@ -65,9 +65,9 @@ export default function Header() {
               <Link to={`/${lang}/Ecorces`} onClick={closeMenu}>
                 Ecorces
               </Link>
-              <Link to={`/${lang}/IlesBienheureuses`} onClick={closeMenu}>
+              {/*<Link to={`/${lang}/IlesBienheureuses`} onClick={closeMenu}>
                 Iles Bienheureuses
-              </Link>
+              </Link>*/}
             </div>
           </div>
 
