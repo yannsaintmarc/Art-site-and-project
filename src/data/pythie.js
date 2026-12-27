@@ -25,7 +25,7 @@ Les images présentées ici sont des repères provisoires. Elles seront remplac�
 PYTHIE prompts us to examine our relationship with belief and the ways in which forms of divination persist—now through the use of computerized systems—in a constant metamorphosis of authoritative discourse.
 
 The images shown here are temporary markers. They will be replaced by the final works and their production details.`,
-    residence: `This page is conceived as a working space: an open sequence of photographs, fragments, and texts. It can evolve with the project without fixing its narrative too early.`,
+    residence: `This page is conceived as a working space: an open sequence of photographs, fragments, and texts. It can evolve with the project without fixing its narrative too early`,
     sequence: images,
   },
 };

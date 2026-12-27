@@ -1,5 +1,5 @@
 import useLang from "../hooks/useLang";
-import { ruinsContent } from "../data/ruins";
+import { ruinsContent } from "../data/ruines";
 
 import ImageSequence from "../components/ImageSequence";
 import TextBlock from "../components/TextBlock";
